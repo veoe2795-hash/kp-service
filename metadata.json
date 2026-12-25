@@ -1,0 +1,8 @@
+{
+  "name": "KP Services",
+  "description": "Computer Repair, CCTV Camera Installation, Sales & Service, and complete IT, Home & Digital Services under one roof in Vasai (E).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,361 @@
+@import "tailwindcss";
+
+:root {
+  --kp-primary: #061b50;
+  --kp-secondary: #087bff;
+  --kp-accent: #087bff;
+  --kp-red: #e11d2a;
+  --kp-gold: #ffc928;
+  --kp-whatsapp: #16a34a;
+  --kp-bg: #ffffff;
+  --kp-surface: #f4f8ff;
+  --kp-text: #0b1633;
+  --kp-button: #e11d2a;
+  --kp-card-bg: #ffffff;
+  --kp-border: #dbe7fb;
+  --kp-header-bg: #ffffff;
+  --kp-footer-bg: #041238;
+  --kp-radius: 16px;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background-color: var(--kp-bg);
+  color: var(--kp-text);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-kp-outfit {
+  font-family: "Outfit", ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-kp-jakarta {
+  font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-kp-manrope {
+  font-family: "Manrope", ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-kp-dm {
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Smooth anchor offset so sticky header never covers headings */
+.kp-scroll-anchor {
+  scroll-margin-top: 108px;
+}
+
+@media (max-width: 639px) {
+  .kp-scroll-anchor {
+    scroll-margin-top: 94px;
+  }
+}
+
+/* Gentle logo entrance */
+@keyframes kpLogoEnter {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.kp-logo-enter {
+  animation: kpLogoEnter 420ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Golden light-sweep shine */
+@keyframes kpLogoShine {
+  0% {
+    transform: translateX(-150%) skewX(-22deg);
+  }
+  40%, 100% {
+    transform: translateX(240%) skewX(-22deg);
+  }
+}
+
+.kp-logo-shine::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 55%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 212, 0, 0.42),
+    rgba(255, 255, 255, 0.5),
+    transparent
+  );
+  animation: kpLogoShine 4s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* Subtle glowing border pulse */
+@keyframes kpLogoGlow {
+  0%, 100% {
+    box-shadow: 0 0 10px rgba(245, 184, 0, 0.34), 0 0 18px rgba(230, 0, 122, 0.16);
+  }
+  50% {
+    box-shadow: 0 0 16px rgba(245, 184, 0, 0.55), 0 0 26px rgba(230, 0, 122, 0.28);
+  }
+}
+
+.kp-logo-glow {
+  animation: kpLogoGlow 3.2s ease-in-out infinite;
+}
+
+/* Gentle floating motion */
+@keyframes kpLogoFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-2.5px);
+  }
+}
+
+.kp-logo-float {
+  animation: kpLogoFloat 3.4s ease-in-out infinite;
+}
+
+/* Subtle rotating conic highlight ring */
+@keyframes kpSpinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.kp-logo-ring-spin {
+  animation: kpSpinSlow 10s linear infinite;
+}
+
+/* Pure CSS reveal utility for lightweight animations */
+@keyframes kpFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.kp-fade-up {
+  animation: kpFadeUp 420ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Clean white corporate card with refined hover shadow */
+.kp-white-card {
+  box-shadow: 0 3px 14px -5px rgba(6, 27, 80, 0.10), 0 1px 3px rgba(8, 123, 255, 0.06);
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1), border-color 180ms ease;
+}
+
+.kp-white-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 30px -12px rgba(6, 27, 80, 0.22), 0 4px 14px -4px rgba(8, 123, 255, 0.20);
+  border-color: rgba(8, 123, 255, 0.55);
+}
+
+/* Subtle blue-tinted glow card alias */
+.kp-glow-card {
+  box-shadow: 0 4px 16px -6px rgba(6, 27, 80, 0.14), 0 2px 10px -4px rgba(8, 123, 255, 0.16);
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1), border-color 180ms ease;
+}
+
+.kp-glow-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 30px -12px rgba(6, 27, 80, 0.24), 0 6px 20px -6px rgba(8, 123, 255, 0.28);
+}
+
+/* Glossy white glass service-strip card matching desktop & mobile references */
+.kp-strip-card {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.98) 0%, rgba(239, 246, 255, 0.94) 100%);
+  box-shadow: 0 8px 20px -10px rgba(4, 18, 56, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1), border-color 180ms ease;
+}
+
+.kp-strip-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 28px -10px rgba(4, 18, 56, 0.52), 0 0 0 1px rgba(8, 123, 255, 0.45);
+  border-color: #087bff;
+}
+
+/* Hero glowing blue circular platform beneath tech showcase */
+.kp-tech-platform {
+  background: radial-gradient(ellipse at center, rgba(8, 123, 255, 0.85) 0%, rgba(6, 54, 168, 0.58) 45%, rgba(4, 18, 56, 0) 72%);
+  box-shadow: 0 0 28px rgba(8, 123, 255, 0.55), inset 0 2px 10px rgba(186, 230, 253, 0.65);
+}
+
+/* Horizontal scrollbar hide for neat mobile strips */
+.kp-no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.kp-no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle architectural dot grid texture */
+.kp-grid-pattern {
+  background-image: radial-gradient(rgba(6, 27, 80, 0.065) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Smooth GPU-composited hero float for tech product stage */
+@keyframes kpHeroFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0);
+  }
+}
+
+.kp-hero-float {
+  animation: kpHeroFloat 5.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Ambient glowing mesh drift behind hero products */
+@keyframes kpMeshShift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.55;
+  }
+  50% {
+    transform: translate3d(14px, -10px, 0) scale(1.06);
+    opacity: 0.78;
+  }
+}
+
+.kp-mesh-shift {
+  animation: kpMeshShift 8s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.kp-mesh-shift-delayed {
+  animation: kpMeshShift 10s ease-in-out 2s infinite reverse;
+  will-change: transform, opacity;
+}
+
+/* Smooth light sheen sweeping across highlight badge */
+@keyframes kpBadgeShimmer {
+  0% {
+    transform: translateX(-160%) skewX(-22deg);
+  }
+  38%, 100% {
+    transform: translateX(260%) skewX(-22deg);
+  }
+}
+
+.kp-badge-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.kp-badge-shimmer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.55),
+    transparent
+  );
+  animation: kpBadgeShimmer 4.5s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* Smooth animated gradient accent bar */
+@keyframes kpBorderFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.kp-border-flow {
+  background-size: 200% 100%;
+  animation: kpBorderFlow 6s ease infinite;
+}
+
+/* Soft pulsing dot reserved for optional dynamic markers */
+@keyframes kpPulseDot {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.25);
+    opacity: 0.5;
+  }
+}
+
+.kp-pulse-dot {
+  animation: kpPulseDot 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kp-logo-shine::after,
+  .kp-logo-glow,
+  .kp-logo-float,
+  .kp-logo-ring-spin,
+  .kp-logo-enter,
+  .kp-fade-up,
+  .kp-hero-float,
+  .kp-mesh-shift,
+  .kp-mesh-shift-delayed,
+  .kp-badge-shimmer::after,
+  .kp-border-flow,
+  .kp-pulse-dot {
+    animation: none !important;
+  }
+  .kp-logo-shine::after,
+  .kp-badge-shimmer::after {
+    display: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+.kp-reduce-motion .kp-logo-shine::after,
+.kp-reduce-motion .kp-logo-glow,
+.kp-reduce-motion .kp-logo-float,
+.kp-reduce-motion .kp-logo-ring-spin,
+.kp-reduce-motion .kp-logo-enter,
+.kp-reduce-motion .kp-fade-up,
+.kp-reduce-motion .kp-hero-float,
+.kp-reduce-motion .kp-mesh-shift,
+.kp-reduce-motion .kp-mesh-shift-delayed,
+.kp-reduce-motion .kp-badge-shimmer::after,
+.kp-reduce-motion .kp-border-flow,
+.kp-reduce-motion .kp-pulse-dot {
+  animation: none !important;
+}
+
+.kp-reduce-motion .kp-logo-shine::after,
+.kp-reduce-motion .kp-badge-shimmer::after {
+  display: none;
+}

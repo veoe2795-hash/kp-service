@@ -1,0 +1,1531 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-25T08:18:17.787Z",
+  "settings": {
+    "website": {
+      "brandName": "KP Services",
+      "brandHighlight": "KP",
+      "brandSecondary": "Services",
+      "tagline": "Your One Stop Solution for All Services",
+      "seoTitle": "KP Services – Computer Repair, CCTV, IT & Multi-Service Hub | Vasai (E)",
+      "seoDescription": "KP Services in Vasai (E) offers Computer & Laptop Repair, CCTV Camera Installation, Printer Service, Networking, Home Appliances, Interior, Fabrication, Printing, Packers & Movers, and Insurance."
+    },
+    "header": {
+      "announcementEnabled": true,
+      "announcementText": "Best Service • Best Support",
+      "callButtonText": "Call Now",
+      "enquiryButtonText": "Enquiry Now",
+      "enquiryButtonLink": "/contact"
+    },
+    "logo": {
+      "customLogoUrl": "",
+      "monogram": "KP",
+      "showMonogramBadge": true,
+      "showTaglineInHeader": true
+    },
+    "banner": {
+      "titleHighlight": "KP",
+      "titleWhite": "Services",
+      "subtitleLine1": "Computer Repair,",
+      "subtitleHighlight": "Sales & Service",
+      "badgeText": "All IT, Home & Digital Services Under One Roof",
+      "bullets": [
+        "Expert Service",
+        "Affordable Price",
+        "Fast Support"
+      ],
+      "rightCallout": "One Stop Solution for All Your Needs",
+      "desktopImage": "/images/kp-hero-desktop-pro.webp",
+      "mobileImage": "/images/kp-hero-mobile.webp",
+      "primaryCtaText": "WhatsApp Enquiry",
+      "primaryCtaLink": "/contact",
+      "secondaryCtaText": "Call Now",
+      "secondaryCtaLink": "tel:+918421118455",
+      "gradientPreset": "white-light"
+    },
+    "home": {
+      "servicesHeading": "Our Services",
+      "servicesDescription": "Complete IT, computer repair, CCTV, printer, home appliance, interior, fabrication, printing, relocation, and insurance solutions under one roof.",
+      "viewAllButtonText": "View All Services",
+      "showCategoryStrip": true,
+      "showFeaturedServices": true,
+      "showHighlightsStrip": true,
+      "showContactBar": true,
+      "maxFeaturedServices": 8,
+      "highlights": [
+        {
+          "id": "hl_1",
+          "title": "Multi-Service Hub",
+          "subtitle": "IT, Home & Business",
+          "icon": "ShieldCheck"
+        },
+        {
+          "id": "hl_2",
+          "title": "Direct Support",
+          "subtitle": "Call & WhatsApp Ready",
+          "icon": "Headphones"
+        },
+        {
+          "id": "hl_3",
+          "title": "Fast Response",
+          "subtitle": "Vasai (E) Local Service",
+          "icon": "Zap"
+        },
+        {
+          "id": "hl_4",
+          "title": "One-Stop Partner",
+          "subtitle": "Personal & Commercial",
+          "icon": "Users"
+        }
+      ]
+    },
+    "about": {
+      "flowchartTitle": "Complete Services Hub",
+      "flowchartSubtitle": "Every core category under one trusted contact",
+      "flowchartCenterLabel": "KP Services",
+      "flowchartCenterSublabel": "One-Stop Partner",
+      "headline": "About KP Services",
+      "intro": "Any Problem? One reliable local contact in Vasai (E) for IT, home, fabrication, printing, shifting, and insurance services.",
+      "description": "KP Services operates from Shop No. 27, Dhanya Sativali Nagari Bldg., Sativali Naka, Vasai (E) 401208. We help homes, shops, offices, and industrial clients coordinate essential technical, repair, interior, fabrication, printing, packers & movers, and insurance services through a single accessible team.",
+      "mission": "To provide practical, honest, and timely service coordination across IT, home maintenance, and business requirements with clear communication.",
+      "vision": "To be the dependable neighborhood multi-service partner for households, retail businesses, and offices across Vasai (E).",
+      "whyChooseUs": [
+        "Wide range of IT, home, fabrication, printing, and insurance services under one roof",
+        "Direct telephone and WhatsApp enquiry access without automated barriers",
+        "Transparent communication before repair, installation, or site work starts",
+        "Conveniently located at Sativali Naka, Vasai (E)"
+      ],
+      "businessHighlights": [
+        {
+          "label": "Service Categories",
+          "value": "7 Core Groups"
+        },
+        {
+          "label": "Primary Location",
+          "value": "Sativali Naka, Vasai (E)"
+        },
+        {
+          "label": "Direct Enquiry",
+          "value": "Phone & WhatsApp"
+        },
+        {
+          "label": "Client Scope",
+          "value": "Home, Office & Shop"
+        }
+      ],
+      "showBusinessCardImage": true,
+      "businessCardImage": "/assets/aistudio/WhatsApp_Image_2026-12-23_at_8.10.47_PM_3f978514.jpeg",
+      "portfolioImage": "/assets/aistudio/WhatsApp_Image_2026-12-23_at_8.10.47_PM__1__5f452c4d.jpeg"
+    },
+    "contact": {
+      "phoneDisplay": "+91 8421118455",
+      "phoneTel": "+918421118455",
+      "whatsappNumber": "918421118455",
+      "whatsappDefaultMessage": "Hello KP Services, I would like to enquire about your services.",
+      "whatsappServiceMessageTemplate": "Hello KP Services, I would like to enquire about {{service}}. Please share details.",
+      "email": "",
+      "address": "Shop No. 27, Dhanya Sativali Nagari Bldg., Sativali Naka, Vasai (E) 401208",
+      "workingHours": "Call or WhatsApp for shop timings & appointment availability"
+    },
+    "social": [
+      {
+        "id": "soc_fb",
+        "platform": "facebook",
+        "label": "Facebook",
+        "url": "",
+        "enabled": false,
+        "order": 1
+      },
+      {
+        "id": "soc_yt",
+        "platform": "youtube",
+        "label": "YouTube",
+        "url": "",
+        "enabled": false,
+        "order": 2
+      },
+      {
+        "id": "soc_ig",
+        "platform": "instagram",
+        "label": "Instagram",
+        "url": "",
+        "enabled": false,
+        "order": 3
+      },
+      {
+        "id": "soc_wa",
+        "platform": "whatsapp",
+        "label": "WhatsApp",
+        "url": "https://wa.me/918421118455?text=Hello%20KP%20Services%2C%20I%20would%20like%20to%20enquire.",
+        "enabled": true,
+        "order": 4
+      },
+      {
+        "id": "soc_g",
+        "platform": "google",
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=KP%20Services%20Shop%20No.%2027%2C%20Dhanya%20Sativali%20Nagari%20Bldg.%2C%20Sativali%20Naka%2C%20Vasai%20(E)%20401208",
+        "enabled": true,
+        "order": 5
+      }
+    ],
+    "maps": {
+      "addressLabel": "Shop No. 27, Dhanya Sativali Nagari Bldg., Sativali Naka, Vasai (E) 401208",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=KP%20Services%20Shop%20No.%2027%2C%20Dhanya%20Sativali%20Nagari%20Bldg.%2C%20Sativali%20Naka%2C%20Vasai%20(E)%20401208",
+      "embedUrl": "https://maps.google.com/maps?q=Sativali%20Naka%2C%20Vasai%20East%2C%20401208&t=&z=15&ie=UTF8&iwloc=&output=embed",
+      "buttonText": "View on Google Maps"
+    },
+    "theme": {
+      "preset": "kp-white-premium",
+      "primaryColor": "#061B50",
+      "secondaryColor": "#087BFF",
+      "accentColor": "#087BFF",
+      "backgroundColor": "#FFFFFF",
+      "textColor": "#0B1633",
+      "buttonColor": "#E11D2A",
+      "cardBackground": "#FFFFFF",
+      "borderColor": "#DBE7FB",
+      "headerBackground": "#FFFFFF",
+      "footerBackground": "#041238",
+      "fontFamily": "outfit",
+      "borderRadius": "rounded",
+      "cardStyle": "clean"
+    },
+    "animations": {
+      "enabled": true,
+      "style": "smooth",
+      "reduceMotion": false,
+      "logoShine": true
+    },
+    "navigation": [
+      {
+        "id": "nav_home",
+        "label": "Home",
+        "href": "/",
+        "enabled": true,
+        "order": 1,
+        "isSystem": true
+      },
+      {
+        "id": "nav_services",
+        "label": "Services",
+        "href": "/services",
+        "enabled": true,
+        "order": 2,
+        "isDropdown": true,
+        "isSystem": true
+      },
+      {
+        "id": "nav_about",
+        "label": "About Us",
+        "href": "/about",
+        "enabled": true,
+        "order": 3,
+        "isSystem": true
+      },
+      {
+        "id": "nav_gallery",
+        "label": "Gallery",
+        "href": "/gallery",
+        "enabled": true,
+        "order": 4,
+        "isSystem": true
+      },
+      {
+        "id": "nav_offers",
+        "label": "Offers",
+        "href": "/offers",
+        "enabled": true,
+        "order": 5,
+        "isSystem": true
+      },
+      {
+        "id": "nav_contact",
+        "label": "Contact Us",
+        "href": "/contact",
+        "enabled": true,
+        "order": 6,
+        "isSystem": true
+      }
+    ],
+    "footer": {
+      "brandIntro": "KP Services — Computer Repair, CCTV, Printer, Home Appliances, Interior, Fabrication, Printing, Packers & Movers, and Insurance services at Sativali Naka, Vasai (E).",
+      "copyrightText": "© KP Services. All rights reserved.",
+      "showAdminLink": true,
+      "adminLinkLabel": "Admin Panel"
+    }
+  },
+  "categories": [
+    {
+      "id": "cat_it",
+      "slug": "computer-it-services",
+      "name": "Computer & IT Services",
+      "shortName": "Computer & IT",
+      "description": "Computer & laptop repair, sales, CCTV installation, printers, networking, software solutions, and data recovery.",
+      "icon": "Monitor",
+      "image": "/images/svc-computer-repair.webp",
+      "accentColor": "#E6007A",
+      "order": 1,
+      "enabled": true,
+      "showInStrip": true
+    },
+    {
+      "id": "cat_appliances",
+      "slug": "home-appliances-electronics",
+      "name": "Home Appliances & Electronics",
+      "shortName": "Appliances",
+      "description": "AC & fridge repair, home appliance servicing, electronics repair, and electrician support.",
+      "icon": "Wind",
+      "accentColor": "#2563EB",
+      "order": 2,
+      "enabled": true,
+      "showInStrip": true,
+      "image": "/images/svc-ac-repair.webp"
+    },
+    {
+      "id": "cat_interior",
+      "slug": "interior-home-services",
+      "name": "Interior & Home Services",
+      "shortName": "Interior & Home",
+      "description": "Interior designing, modular kitchens, furniture work, painting, plumbing, flooring, and home renovation.",
+      "icon": "Home",
+      "image": "/images/svc-interior-living.webp",
+      "accentColor": "#F59E0B",
+      "order": 3,
+      "enabled": true,
+      "showInStrip": true
+    },
+    {
+      "id": "cat_fabrication",
+      "slug": "fabrication-construction",
+      "name": "Fabrication & Construction",
+      "shortName": "Fabrication",
+      "description": "Steel fabrication, sliding work, gate fabrication, staircases, and structural work.",
+      "icon": "Hammer",
+      "accentColor": "#0EA5E9",
+      "order": 4,
+      "enabled": true,
+      "showInStrip": true,
+      "image": "/images/svc-fabrication-gate.webp"
+    },
+    {
+      "id": "cat_printing",
+      "slug": "printing-designing",
+      "name": "Printing & Designing",
+      "shortName": "Print & Design",
+      "description": "Graphic designing, printing, binding, and custom designing services.",
+      "icon": "Palette",
+      "accentColor": "#DB2777",
+      "order": 5,
+      "enabled": true,
+      "showInStrip": true,
+      "image": "/images/svc-graphic-design.webp"
+    },
+    {
+      "id": "cat_packers",
+      "slug": "packers-movers",
+      "name": "Packers & Movers",
+      "shortName": "Packers & Movers",
+      "description": "Organized packing and shifting services for homes and offices.",
+      "icon": "Truck",
+      "accentColor": "#16A34A",
+      "order": 6,
+      "enabled": true,
+      "showInStrip": true,
+      "image": "/images/svc-packers-movers.webp"
+    },
+    {
+      "id": "cat_insurance",
+      "slug": "insurance-services",
+      "name": "Insurance Services",
+      "shortName": "Insurance",
+      "description": "Assistance with Life, Mediclaim/Medical, Vehicle, and Factory / Office / Stock insurance.",
+      "icon": "ShieldCheck",
+      "accentColor": "#7C3AED",
+      "order": 7,
+      "enabled": true,
+      "showInStrip": true,
+      "image": "/images/svc-insurance.webp"
+    }
+  ],
+  "services": [
+    {
+      "id": "svc_computer_repair",
+      "slug": "computer-repair",
+      "name": "Computer Repair",
+      "categoryId": "cat_it",
+      "shortDescription": "Desktop diagnostics, hardware troubleshooting, component replacement, and OS setup.",
+      "fullDescription": "KP Services provides dependable desktop computer repair covering hardware diagnosis, motherboard and SMPS issues, upgrades, virus removal, and clean operating system installation.",
+      "benefits": [
+        "Accurate hardware and software diagnostics",
+        "RAM, SSD, motherboard, and power supply upgrades",
+        "OS installation, driver setup, and tuning",
+        "Direct local support in Vasai (E)"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-computer-repair.webp",
+      "gallery": [
+        "/images/svc-computer-repair.webp"
+      ],
+      "icon": "Monitor",
+      "featured": true,
+      "active": true,
+      "published": true,
+      "order": 1,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Computer%20Repair",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_laptop_repair",
+      "slug": "laptop-repair",
+      "name": "Laptop Repair",
+      "categoryId": "cat_it",
+      "shortDescription": "Screen, keyboard, battery, hinge, charging port, and motherboard service for laptops.",
+      "fullDescription": "Complete laptop troubleshooting and repair for home and office users, including display replacements, keyboard fixes, battery checks, thermal cleaning, and SSD upgrades.",
+      "benefits": [
+        "Performance upgrades with SSD and RAM",
+        "Screen, keyboard, and battery replacement support",
+        "Overheating cleanup and fan servicing",
+        "Software setup and system optimization"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-laptop-repair.webp",
+      "gallery": [
+        "/images/svc-laptop-repair.webp"
+      ],
+      "icon": "Laptop",
+      "featured": true,
+      "active": true,
+      "published": true,
+      "order": 2,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Laptop%20Repair",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_cctv_installation",
+      "slug": "cctv-camera-installation",
+      "name": "CCTV Camera Installation",
+      "categoryId": "cat_it",
+      "shortDescription": "Dome and bullet CCTV camera setup, DVR/NVR configuration, and mobile viewing setup.",
+      "fullDescription": "Security camera installation and maintenance for homes, shops, offices, and factories. Includes clean cabling, camera positioning, recorder setup, and remote mobile viewing configuration.",
+      "benefits": [
+        "Dome, bullet, and IP camera setups",
+        "DVR / NVR installation and storage setup",
+        "Mobile app live-view configuration",
+        "Existing camera troubleshooting and servicing"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-cctv-camera.webp",
+      "gallery": [
+        "/images/svc-cctv-camera.webp"
+      ],
+      "icon": "Video",
+      "featured": true,
+      "active": true,
+      "published": true,
+      "order": 3,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=CCTV%20Camera%20Installation",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_printer_service",
+      "slug": "printer-service",
+      "name": "Printer Service",
+      "categoryId": "cat_it",
+      "shortDescription": "Inkjet and laser printer repair, driver setup, refilling guidance, and maintenance.",
+      "fullDescription": "Troubleshooting and servicing for home and office printers including paper jam fixes, print-head issues, scanner configuration, network sharing, and driver installation.",
+      "benefits": [
+        "Inkjet and laser printer repair support",
+        "USB and Wi-Fi printer configuration",
+        "Scanner and multifunction setup",
+        "Routine maintenance and cleaning"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-printer-service.webp",
+      "gallery": [
+        "/images/svc-printer-service.webp"
+      ],
+      "icon": "Printer",
+      "featured": true,
+      "active": true,
+      "published": true,
+      "order": 4,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Printer%20Service",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_networking",
+      "slug": "networking",
+      "name": "Networking",
+      "categoryId": "cat_it",
+      "shortDescription": "Router setup, LAN cabling, Wi-Fi coverage improvement, and office network support.",
+      "fullDescription": "Reliable wired and wireless networking setup for homes, retail counters, and offices. Covers router configuration, structured cabling, switch setup, and connectivity troubleshooting.",
+      "benefits": [
+        "Wi-Fi router and access point setup",
+        "LAN cabling and network troubleshooting",
+        "Shared printer and file access setup",
+        "Support for home and small office networks"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-networking.webp",
+      "gallery": [
+        "/images/svc-networking.webp"
+      ],
+      "icon": "Wifi",
+      "featured": true,
+      "active": true,
+      "published": true,
+      "order": 5,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Networking",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_data_recovery",
+      "slug": "data-recovery",
+      "name": "Data Recovery",
+      "categoryId": "cat_it",
+      "shortDescription": "Assistance for recovering files from hard drives, SSDs, pen drives, and memory cards.",
+      "fullDescription": "Careful file recovery assessment for accidentally deleted files, formatted drives, or unresponsive storage media. Reach out directly before overwriting data on affected drives.",
+      "benefits": [
+        "Hard drive, SSD, and USB drive assessment",
+        "Careful non-destructive initial inspection",
+        "Backup and transfer to safe storage",
+        "Direct guidance on data safety"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-data-recovery.webp",
+      "gallery": [
+        "/images/svc-data-recovery.webp"
+      ],
+      "icon": "HardDrive",
+      "featured": true,
+      "active": true,
+      "published": true,
+      "order": 6,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Data%20Recovery",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_software_solutions",
+      "slug": "software-solutions",
+      "name": "Software Solutions",
+      "categoryId": "cat_it",
+      "shortDescription": "Operating system setup, antivirus, office suites, backups, and utility configuration.",
+      "fullDescription": "Software installation, troubleshooting, and optimization for personal PCs and office workstations so systems run cleanly and securely.",
+      "benefits": [
+        "Clean OS installation and updates",
+        "Antivirus and security setup",
+        "Office productivity tools configuration",
+        "System backup and migration help"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-software-solutions.webp",
+      "gallery": [
+        "/images/svc-software-solutions.webp"
+      ],
+      "icon": "Code2",
+      "featured": true,
+      "active": true,
+      "published": true,
+      "order": 7,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Software%20Solutions",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_graphic_designing",
+      "slug": "graphic-designing",
+      "name": "Graphic Designing",
+      "categoryId": "cat_printing",
+      "shortDescription": "Business cards, banners, flyers, brochures, and custom promotional design layouts.",
+      "fullDescription": "Clean and print-ready graphic design services tailored for local businesses, shops, offices, and personal occasions.",
+      "benefits": [
+        "Visiting cards, flyers, and poster design",
+        "Print-ready artwork preparation",
+        "Consistent brand typography and colors",
+        "Smooth handoff to printing and binding"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-graphic-design.webp",
+      "gallery": [
+        "/images/svc-graphic-design.webp"
+      ],
+      "icon": "Palette",
+      "featured": true,
+      "active": true,
+      "published": true,
+      "order": 8,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Graphic%20Designing",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_desktop_repair",
+      "slug": "desktop-repair",
+      "name": "Desktop Repair",
+      "categoryId": "cat_it",
+      "shortDescription": "Complete servicing for custom and branded desktop PCs.",
+      "fullDescription": "From power issues and display problems to slow boot times and cabinet upgrades, KP Services handles practical desktop repair and servicing.",
+      "benefits": [
+        "Hardware fault finding",
+        "Component replacement and upgrades",
+        "Dust cleaning and thermal paste renewal"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-desktop-repair.webp",
+      "gallery": [
+        "/images/svc-desktop-repair.webp"
+      ],
+      "icon": "Cpu",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 9,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Desktop%20Repair",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_computer_sales",
+      "slug": "computer-sales",
+      "name": "Computer Sales",
+      "categoryId": "cat_it",
+      "shortDescription": "Custom-assembled desktops and office PCs matched to your requirement.",
+      "fullDescription": "Get practical recommendations for home, study, retail billing, or office desktop computers tailored to your usage and budget.",
+      "benefits": [
+        "Requirement-based PC configurations",
+        "Home, office, and billing counter setups",
+        "Complete setup with monitor and peripherals"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-computer-sales.webp",
+      "gallery": [
+        "/images/svc-computer-sales.webp"
+      ],
+      "icon": "MonitorSmartphone",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 10,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Computer%20Sales",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_laptop_sales",
+      "slug": "laptop-sales",
+      "name": "Laptop Sales",
+      "categoryId": "cat_it",
+      "shortDescription": "Guidance and sales enquiry for laptops suited to work, study, and business.",
+      "fullDescription": "Enquire for current laptop availability, configuration advice, and initial software setup for students, professionals, and businesses.",
+      "benefits": [
+        "Configuration guidance for your workload",
+        "Initial setup and data transfer support",
+        "Accessories and protection options"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-laptop-sales.webp",
+      "gallery": [
+        "/images/svc-laptop-sales.webp"
+      ],
+      "icon": "Laptop",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 11,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Laptop%20Sales",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_computer_accessories",
+      "slug": "computer-accessories",
+      "name": "Computer Accessories",
+      "categoryId": "cat_it",
+      "shortDescription": "Keyboards, mice, cables, adapters, routers, storage drives, and peripherals.",
+      "fullDescription": "Enquire for everyday computer and laptop accessories including keyboards, wireless mice, HDMI/VGA cables, SSDs, RAM, chargers, and external drives.",
+      "benefits": [
+        "Essential home and office peripherals",
+        "Cables, adapters, and power accessories",
+        "Storage upgrades and external backups"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-computer-accessories.webp",
+      "gallery": [
+        "/images/svc-computer-accessories.webp"
+      ],
+      "icon": "Keyboard",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 12,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Computer%20Accessories",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_hardware_support",
+      "slug": "hardware-support",
+      "name": "Hardware Support",
+      "categoryId": "cat_it",
+      "shortDescription": "Ongoing hardware maintenance, upgrades, and troubleshooting for PCs and peripherals.",
+      "fullDescription": "Hands-on hardware support for homes and offices needing fast fault identification and reliable parts replacement.",
+      "benefits": [
+        "Diagnostic inspection before repair",
+        "Upgrades for ageing systems",
+        "Peripheral compatibility checks"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-hardware-support.webp",
+      "gallery": [
+        "/images/svc-hardware-support.webp"
+      ],
+      "icon": "Wrench",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 13,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Hardware%20Support",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_ac_repair",
+      "slug": "ac-repair",
+      "name": "AC Repair",
+      "categoryId": "cat_appliances",
+      "shortDescription": "Split and window AC servicing, cooling checks, and repair support.",
+      "fullDescription": "Maintenance, inspection, and repair enquiries for split and window air conditioners for residential and commercial spaces.",
+      "benefits": [
+        "Split and window AC servicing",
+        "Cooling performance and leak inspection",
+        "Routine cleaning and maintenance"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-ac-repair.webp",
+      "gallery": [
+        "/images/svc-ac-repair.webp"
+      ],
+      "icon": "Wind",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 14,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=AC%20Repair",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_fridge_repair",
+      "slug": "fridge-repair",
+      "name": "Fridge Repair",
+      "categoryId": "cat_appliances",
+      "shortDescription": "Single and double-door refrigerator inspection, cooling issues, and repairs.",
+      "fullDescription": "Prompt repair support for domestic and shop refrigerators experiencing cooling problems, noise, or electrical faults.",
+      "benefits": [
+        "Cooling and thermostat inspection",
+        "Electrical and compressor diagnostics",
+        "Support for home and commercial units"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-fridge-repair.webp",
+      "gallery": [
+        "/images/svc-fridge-repair.webp"
+      ],
+      "icon": "ThermometerSnowflake",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 15,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Fridge%20Repair",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_home_appliances_repair",
+      "slug": "home-appliances-repair",
+      "name": "Home Appliances Repair",
+      "categoryId": "cat_appliances",
+      "shortDescription": "Practical repair support for everyday household electrical appliances.",
+      "fullDescription": "Get help diagnosing and repairing common home appliances with direct coordination through KP Services.",
+      "benefits": [
+        "Fault diagnosis and repair guidance",
+        "Convenient single-point booking",
+        "Clear communication before work begins"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-home-appliances.webp",
+      "gallery": [
+        "/images/svc-home-appliances.webp"
+      ],
+      "icon": "Plug",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 16,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Home%20Appliances%20Repair",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_electronics_repair",
+      "slug": "electronics-repair",
+      "name": "Electronics Repair",
+      "categoryId": "cat_appliances",
+      "shortDescription": "Diagnostic inspection and repair enquiry for electronic devices.",
+      "fullDescription": "Repair assistance for household and office electronics, power adapters, and basic electronic units.",
+      "benefits": [
+        "Practical troubleshooting",
+        "Component-level inspection where feasible",
+        "Transparent repair advice"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-electronics-repair.webp",
+      "gallery": [
+        "/images/svc-electronics-repair.webp"
+      ],
+      "icon": "Zap",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 17,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Electronics%20Repair",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_electrician",
+      "slug": "electrician-services",
+      "name": "Electrician",
+      "categoryId": "cat_appliances",
+      "shortDescription": "Electrical wiring checks, switchboard work, lighting, and fault resolution.",
+      "fullDescription": "Listed on the KP Services business card: general electrician assistance for homes, shops, and offices including fittings, wiring checks, and fault repairs.",
+      "benefits": [
+        "Lighting and fixture installation",
+        "Switchboard and socket repairs",
+        "Wiring inspection and fault finding"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-electrician.webp",
+      "gallery": [
+        "/images/svc-electrician.webp"
+      ],
+      "icon": "Lightbulb",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 18,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Electrician",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_interior_designing",
+      "slug": "interior-designing",
+      "name": "Interior Designing",
+      "categoryId": "cat_interior",
+      "shortDescription": "Functional interior layouts for homes, executive cabins, and offices.",
+      "fullDescription": "Space planning and interior finishing support designed to make homes, retail shops, and office spaces practical and welcoming.",
+      "benefits": [
+        "Residential and office interior planning",
+        "Lighting and finish coordination",
+        "Single-point execution with carpentry and painting"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-interior-living.webp",
+      "gallery": [
+        "/images/svc-interior-living.webp"
+      ],
+      "icon": "Compass",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 19,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Interior%20Designing",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_modular_kitchen",
+      "slug": "modular-kitchen",
+      "name": "Modular Kitchen",
+      "categoryId": "cat_interior",
+      "shortDescription": "Custom modular kitchen design, cabinets, storage layout, and installation.",
+      "fullDescription": "Tailored modular kitchen work focusing on durable storage, clean finishes, practical work triangles, and coordinated plumbing/electrical readiness.",
+      "benefits": [
+        "Space-efficient cabinet layouts",
+        "Choice of finishes and hardware",
+        "Coordinated kitchen installation work"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-interior-kitchen.webp",
+      "gallery": [
+        "/images/svc-interior-kitchen.webp"
+      ],
+      "icon": "ChefHat",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 20,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Modular%20Kitchen",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_furniture_work",
+      "slug": "furniture-work",
+      "name": "Furniture Work",
+      "categoryId": "cat_interior",
+      "shortDescription": "Custom wardrobes, office workstations, desks, cabinets, and repair work.",
+      "fullDescription": "Carpentry and custom furniture solutions for homes and offices, including executive desks, workstations, wardrobes, and fittings.",
+      "benefits": [
+        "Home and office furniture fabrication",
+        "Workstations and storage cabinets",
+        "Repair and modification of existing units"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-furniture.webp",
+      "gallery": [
+        "/images/svc-furniture.webp"
+      ],
+      "icon": "Armchair",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 21,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Furniture%20Work",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_painting",
+      "slug": "painting",
+      "name": "Painting",
+      "categoryId": "cat_interior",
+      "shortDescription": "Interior and exterior wall painting, touch-ups, and decorative wall finishes.",
+      "fullDescription": "Neat, clean painting services for flats, houses, offices, and shops including surface preparation and decorative accents.",
+      "benefits": [
+        "Interior and exterior painting work",
+        "Wall prep, putty, and clean finishing",
+        "Office and decorative feature walls"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-painting.webp",
+      "gallery": [
+        "/images/svc-painting.webp"
+      ],
+      "icon": "Paintbrush",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 22,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Painting",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_plumbing",
+      "slug": "plumbing",
+      "name": "Plumbing",
+      "categoryId": "cat_interior",
+      "shortDescription": "Pipe fitting, leakage fixes, kitchen/bathroom fixtures, and maintenance.",
+      "fullDescription": "Reliable plumbing support for kitchens, bathrooms, offices, and utility lines covering leakage repairs, pipe work, and fixture installation.",
+      "benefits": [
+        "Leakage detection and pipe repair",
+        "Kitchen and bathroom fixture fitting",
+        "Routine maintenance support"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-plumbing.webp",
+      "gallery": [
+        "/images/svc-plumbing.webp"
+      ],
+      "icon": "Droplets",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 23,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Plumbing",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_flooring",
+      "slug": "flooring",
+      "name": "Flooring",
+      "categoryId": "cat_interior",
+      "shortDescription": "Flooring work and surface upgrades for residential and commercial spaces.",
+      "fullDescription": "Listed on the KP Services business card: practical flooring assistance coordinated alongside renovation, kitchen, and interior work.",
+      "benefits": [
+        "Residential and shop floor upgrades",
+        "Coordinated with renovation and plumbing",
+        "Site visit available on enquiry"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-flooring.webp",
+      "gallery": [
+        "/images/svc-flooring.webp"
+      ],
+      "icon": "LayoutGrid",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 24,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Flooring",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_home_renovation",
+      "slug": "home-renovation",
+      "name": "Home Renovation",
+      "categoryId": "cat_interior",
+      "shortDescription": "Coordinated renovation combining interior, kitchen, painting, plumbing, and flooring.",
+      "fullDescription": "Streamlined home and office renovation managed through a single local contact point across multiple trades.",
+      "benefits": [
+        "Multi-trade renovation coordination",
+        "Kitchen, painting, flooring, and plumbing",
+        "Practical scope planning before start"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-home-renovation.webp",
+      "gallery": [
+        "/images/svc-home-renovation.webp"
+      ],
+      "icon": "Home",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 25,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Home%20Renovation",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_fabrication",
+      "slug": "fabrication",
+      "name": "Fabrication",
+      "categoryId": "cat_fabrication",
+      "shortDescription": "Custom metal and steel fabrication for residential, shop, and industrial use.",
+      "fullDescription": "Practical fabrication work including sheds, frames, grills, railings, and custom steel structures built to site measurements.",
+      "benefits": [
+        "Site measurement and custom fabrication",
+        "Strong welded joints and protective coating",
+        "Residential, shop, and industrial support"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-fabrication.webp",
+      "gallery": [
+        "/images/svc-fabrication.webp"
+      ],
+      "icon": "Hammer",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 26,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Fabrication",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_sliding_work",
+      "slug": "sliding-work",
+      "name": "Sliding Work",
+      "categoryId": "cat_fabrication",
+      "shortDescription": "Aluminum and glass sliding windows, office partitions, and doors.",
+      "fullDescription": "Sliding door, window, and partition solutions ideal for modern homes, balconies, shops, and office cabins.",
+      "benefits": [
+        "Office glass and frame partitions",
+        "Window and door sliding tracks",
+        "Smooth operation and clean finish"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-sliding-work.webp",
+      "gallery": [
+        "/images/svc-sliding-work.webp"
+      ],
+      "icon": "Columns3",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 27,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Sliding%20Work",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_gate_fabrication",
+      "slug": "gate-fabrication",
+      "name": "Gate Fabrication",
+      "categoryId": "cat_fabrication",
+      "shortDescription": "Main entrance gates, decorative iron gates, and safety grills.",
+      "fullDescription": "Custom-fabricated entrance gates, decorative grills, and compound doors matched to your dimensions and design preferences.",
+      "benefits": [
+        "Decorative and heavy-duty gate designs",
+        "Custom width and height fabrication",
+        "Installation and alignment support"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-fabrication-gate.webp",
+      "gallery": [
+        "/images/svc-fabrication-gate.webp"
+      ],
+      "icon": "Fence",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 28,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Gate%20Fabrication",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_staircase_work",
+      "slug": "staircase-work",
+      "name": "Staircase Work",
+      "categoryId": "cat_fabrication",
+      "shortDescription": "Spiral staircases, metal stairs, and railings for homes and commercial units.",
+      "fullDescription": "Space-saving spiral and straight metal staircases engineered for practical access in shops, lofts, residences, and workshops.",
+      "benefits": [
+        "Spiral and straight steel staircases",
+        "Handrails and safety railings",
+        "Site-specific measurements"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-staircase.webp",
+      "gallery": [
+        "/images/svc-staircase.webp"
+      ],
+      "icon": "Layers",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 29,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Staircase%20Work",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_structural_work",
+      "slug": "structural-work",
+      "name": "Structural Work",
+      "categoryId": "cat_fabrication",
+      "shortDescription": "Steel shed framing, roof structures, and commercial structural fabrication.",
+      "fullDescription": "Structural steel fabrication for warehouses, industrial sheds, extensions, and commercial frameworks.",
+      "benefits": [
+        "Industrial and shed steel frameworks",
+        "On-site inspection and planning",
+        "Coordinated fabrication and erection"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-structural-work.webp",
+      "gallery": [
+        "/images/svc-structural-work.webp"
+      ],
+      "icon": "Building2",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 30,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Structural%20Work",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_printing",
+      "slug": "printing",
+      "name": "Printing",
+      "categoryId": "cat_printing",
+      "shortDescription": "Business cards, pamphlets, documents, posters, and commercial printing.",
+      "fullDescription": "Everyday and business printing services covering stationery, promotional prints, and color/black-and-white documents.",
+      "benefits": [
+        "Business stationery and marketing prints",
+        "Color and monochrome document printing",
+        "Consistent finish and quick coordination"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-printing-binding.webp",
+      "gallery": [
+        "/images/svc-printing-binding.webp"
+      ],
+      "icon": "Printer",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 31,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Printing",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_binding",
+      "slug": "binding",
+      "name": "Binding",
+      "categoryId": "cat_printing",
+      "shortDescription": "Spiral, document, and project binding for offices, schools, and records.",
+      "fullDescription": "Neat document finishing and binding services suitable for reports, presentations, manuals, and academic submissions.",
+      "benefits": [
+        "Spiral and standard document binding",
+        "Clean covers and organized presentation",
+        "Pairs smoothly with printing orders"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-binding.webp",
+      "gallery": [
+        "/images/svc-binding.webp"
+      ],
+      "icon": "BookOpen",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 32,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Binding",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_designing_services",
+      "slug": "designing-services",
+      "name": "Designing Services",
+      "categoryId": "cat_printing",
+      "shortDescription": "Custom artwork, layouts, branding materials, and print setup.",
+      "fullDescription": "Practical design services for shop signage, pamphlets, visiting cards, and digital graphics tailored to your business identity.",
+      "benefits": [
+        "Tailored layout design for your brand",
+        "Clean readability for print and screen",
+        "Revision coordination via WhatsApp or in-person"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-designing-services.webp",
+      "gallery": [
+        "/images/svc-designing-services.webp"
+      ],
+      "icon": "PenTool",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 33,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Designing%20Services",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_packers_movers",
+      "slug": "packers-movers",
+      "name": "Packers & Movers",
+      "categoryId": "cat_packers",
+      "shortDescription": "Home, shop, and office shifting support with careful packing and transport.",
+      "fullDescription": "Organized packing and moving assistance for local and regional relocations covering household goods, furniture, and office equipment.",
+      "benefits": [
+        "Household and office relocation assistance",
+        "Organized packing and loading coordination",
+        "Direct scheduling by phone or WhatsApp"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-packers-movers.webp",
+      "gallery": [
+        "/images/svc-packers-movers.webp"
+      ],
+      "icon": "Truck",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 34,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Packers%20%26%20Movers",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_life_insurance",
+      "slug": "life-insurance",
+      "name": "Life Insurance",
+      "categoryId": "cat_insurance",
+      "shortDescription": "Enquiry and assistance for personal and family life insurance needs.",
+      "fullDescription": "Get straightforward guidance and assistance to understand suitable life insurance policy options for your family goals. Contact KP Services directly for details.",
+      "benefits": [
+        "One-to-one assistance for policy enquiries",
+        "Clear documentation guidance",
+        "Local support in Vasai (E)"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-insurance.webp",
+      "gallery": [
+        "/images/svc-insurance.webp"
+      ],
+      "icon": "HeartHandshake",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 35,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Life%20Insurance",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_medical_insurance",
+      "slug": "medical-insurance",
+      "name": "Medical Insurance",
+      "categoryId": "cat_insurance",
+      "shortDescription": "Health and mediclaim insurance assistance for individuals and families.",
+      "fullDescription": "Enquire for guidance on individual and family mediclaim/health insurance policies and required documentation.",
+      "benefits": [
+        "Individual and family mediclaim enquiries",
+        "Straightforward paperwork guidance",
+        "Ongoing point of contact"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-medical-insurance.webp",
+      "gallery": [
+        "/images/svc-medical-insurance.webp"
+      ],
+      "icon": "ShieldPlus",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 36,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Medical%20Insurance",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_vehicle_insurance",
+      "slug": "vehicle-insurance",
+      "name": "Vehicle Insurance",
+      "categoryId": "cat_insurance",
+      "shortDescription": "Two-wheeler, car, and commercial vehicle insurance enquiries and renewals.",
+      "fullDescription": "Assistance with new vehicle policies and timely renewals for bikes, cars, and commercial vehicles.",
+      "benefits": [
+        "Two-wheeler and four-wheeler enquiries",
+        "Commercial vehicle insurance assistance",
+        "Quick renewal coordination"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-vehicle-insurance.webp",
+      "gallery": [
+        "/images/svc-vehicle-insurance.webp"
+      ],
+      "icon": "Car",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 37,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Vehicle%20Insurance",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    },
+    {
+      "id": "svc_factory_office_insurance",
+      "slug": "factory-office-stock-insurance",
+      "name": "Factory / Office / Stock Insurance",
+      "categoryId": "cat_insurance",
+      "shortDescription": "Insurance assistance for factories, offices, shops, and business inventory.",
+      "fullDescription": "Listed on the KP Services business card: business insurance enquiry support covering factory premises, offices, equipment, and stock protection.",
+      "benefits": [
+        "Factory, office, and shop coverage enquiries",
+        "Stock and inventory protection guidance",
+        "Direct local assistance"
+      ],
+      "availableInfo": "Contact KP Services by phone, WhatsApp, or enquiry form for availability, site visit details, and service estimates.",
+      "image": "/images/svc-factory-insurance.webp",
+      "gallery": [
+        "/images/svc-factory-insurance.webp"
+      ],
+      "icon": "ShieldCheck",
+      "featured": false,
+      "active": true,
+      "published": true,
+      "order": 38,
+      "buttonText": "Enquiry Now",
+      "enquiryLink": "/contact?service=Factory%20%2F%20Office%20%2F%20Stock%20Insurance",
+      "createdAt": "2026-12-25T06:44:39.652Z",
+      "updatedAt": "2026-12-25T06:44:39.652Z"
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gal_1",
+      "title": "Desktop & Hardware Repair",
+      "caption": "Computer assembly, upgrades, diagnostics, and hardware servicing.",
+      "category": "Computer & IT",
+      "image": "/images/svc-computer-repair.webp",
+      "order": 1,
+      "published": true,
+      "createdAt": "2026-12-25T07:32:50.643Z"
+    },
+    {
+      "id": "gal_2",
+      "title": "Modern Living Interiors",
+      "caption": "Contemporary home interior planning and finishing work.",
+      "category": "Interior & Home",
+      "image": "/images/svc-interior-living.webp",
+      "order": 2,
+      "published": true,
+      "createdAt": "2026-12-25T07:32:50.643Z"
+    },
+    {
+      "id": "gal_3",
+      "title": "Modular Kitchen Design",
+      "caption": "Functional modular kitchen cabinets and storage layouts.",
+      "category": "Interior & Home",
+      "image": "/images/svc-interior-kitchen.webp",
+      "order": 3,
+      "published": true,
+      "createdAt": "2026-12-25T07:32:50.643Z"
+    },
+    {
+      "id": "gal_4",
+      "title": "Spiral Staircase Fabrication",
+      "caption": "Custom steel and wood staircase fabrication for homes & offices.",
+      "category": "Fabrication",
+      "image": "/images/svc-staircase.webp",
+      "order": 4,
+      "published": true,
+      "createdAt": "2026-12-25T07:32:50.643Z"
+    },
+    {
+      "id": "gal_5",
+      "title": "Office Furniture & Partitions",
+      "caption": "Workstations, executive desks, and glass office partitions.",
+      "category": "Interior & Home",
+      "image": "/images/svc-furniture.webp",
+      "order": 5,
+      "published": true,
+      "createdAt": "2026-12-25T07:32:50.643Z"
+    },
+    {
+      "id": "gal_6",
+      "title": "CCTV Security Cameras",
+      "caption": "Dome and bullet camera installation for homes, shops, and offices.",
+      "category": "CCTV & Security",
+      "image": "/images/svc-cctv-camera.webp",
+      "order": 6,
+      "published": true,
+      "createdAt": "2026-12-25T07:32:50.643Z"
+    },
+    {
+      "id": "gal_7",
+      "title": "Decorative Gate Fabrication",
+      "caption": "Custom wrought-iron entrance gates built to site dimensions.",
+      "category": "Fabrication",
+      "image": "/images/svc-fabrication-gate.webp",
+      "order": 7,
+      "published": true,
+      "createdAt": "2026-12-25T07:32:50.643Z"
+    },
+    {
+      "id": "gal_8",
+      "title": "AC Servicing & Repair",
+      "caption": "Split and window air conditioner cleaning and repair support.",
+      "category": "Home Appliances",
+      "image": "/images/svc-ac-repair.webp",
+      "order": 8,
+      "published": true,
+      "createdAt": "2026-12-25T07:32:50.643Z"
+    },
+    {
+      "id": "gal_9",
+      "title": "Printing & Binding Solutions",
+      "caption": "Brochures, business prints, and spiral document binding.",
+      "category": "Print & Design",
+      "image": "/images/svc-printing-binding.webp",
+      "order": 9,
+      "published": true,
+      "createdAt": "2026-12-25T07:32:50.643Z"
+    },
+    {
+      "id": "gal_10",
+      "title": "Packers & Movers",
+      "caption": "Organized packing and shifting support for homes and offices.",
+      "category": "Packers & Movers",
+      "image": "/images/svc-packers-movers.webp",
+      "order": 10,
+      "published": true,
+      "createdAt": "2026-12-25T07:32:50.643Z"
+    },
+    {
+      "id": "gal_11",
+      "title": "KP Services Portfolio Overview",
+      "caption": "Complete visual overview of KP Services categories.",
+      "category": "Portfolio",
+      "image": "/assets/aistudio/WhatsApp_Image_2026-12-23_at_8.10.47_PM__1__5f452c4d.jpeg",
+      "order": 11,
+      "published": true,
+      "createdAt": "2026-12-25T07:32:50.643Z"
+    },
+    {
+      "id": "gal_12",
+      "title": "Official Business Card",
+      "caption": "KP Services — Sativali Naka, Vasai (E) 401208 · +91 8421118455.",
+      "category": "About",
+      "image": "/assets/aistudio/WhatsApp_Image_2026-12-23_at_8.10.47_PM_3f978514.jpeg",
+      "order": 12,
+      "published": true,
+      "createdAt": "2026-12-25T07:32:50.643Z"
+    }
+  ],
+  "offers": [],
+  "enquiries": [
+    {
+      "id": "enq_my2nhaee_3sx7bt",
+      "fullName": "45",
+      "mobile": "9511090960",
+      "email": "",
+      "serviceId": "svc_computer_repair",
+      "serviceName": "Computer Repair",
+      "message": "hh",
+      "status": "New",
+      "createdAt": "2026-12-25T07:09:39.686Z",
+      "createdAtIST": "25 Dec 2026, 12:39 pm IST",
+      "sourcePage": "home"
+    }
+  ],
+  "adminAuth": {
+    "username": "admin",
+    "passwordHash": "64f2d4657121eb1f6d7a64c56776e74ad70844eec3be051e261b1f795feb20ac61d880cfc2db57cfb454ba369f630cb94c35d1ea21e77b4249f0765ddcbe5a74",
+    "salt": "3601b14bee98ae71cea85ed9c6328c13",
+    "updatedAt": "2026-12-25T06:52:09.249Z"
+  }
+}
